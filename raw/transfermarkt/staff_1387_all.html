@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Human Verification</title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGhuPKTtGH/Ad4M7lp9tnClAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM+HxQRUt7p3M0XHmwAgEQgDvYjvadhjWeetC9f/6JosbHjKM2W81FKdWMOFNHjgpkG568z7q47Udu//T8hSn2s+JT9W8oiNhyWTvuoA==",
+          "iv":"grCzUgA3mgAAAG3b",
+          "context":"ZCxwgPyYmekqHASEafGXIynKIznavPnREhauSNNXlHcAKX1tJSVY+9x+W0Jab6+JuipOaovwnMvSc5aD29wXOiGJZRvaCdsjggjtYXCmwGiP4X646O1wf/qD+6kmyZr2Dp9HnNmgyvFsBvv6JBTLfjWKPT/+4qadVXSp1cYcN6SsRQPj4oDZa3PT+rE1RkdXBiTdeWUq+2u19Q4G1Wxsrqksk+3nziiaekek56hwvw9GGsBpS/GQ+Y03+02iotNegwsQYLR0f6SZjnniMsNSI516simgbksYkgmWv8zOv0R7SCPYZGr/kFu4iGBXiE5LpHBgdPCXLDgPo1x80WIuUpGY8IIRfytQPMgcqbhMS/8HFXrBOSIu1NMNKv3ohYmkBqbLKDrPEo4lswjbmtbcxx8mDj5Tr4RApVd6YxHHFVDqio2levle7UYKv3xQijwFY8OCmf3G8y+KodP/aZuKplkwyZLGnhssjjO0VI7Y5feBdpqil68KWL5hcpgPPoJdh5r0wXG83r8w8eIF6wz8l/DiCFCzz701o1bKmOeM5RC4Eot2eE3D5bCg/kDYXO6q+gBX7NIfzqCqwm9M0KvtOJn+eQ=="
+};
+    </script>
+    <script src="https://6cb07a88f2ca.54698f12.us-east-1.token.awswaf.com/6cb07a88f2ca/9fd9b1ce341a/b4b3dc80406c/challenge.js"></script>
+    <script src="https://6cb07a88f2ca.54698f12.us-east-1.captcha.awswaf.com/6cb07a88f2ca/9fd9b1ce341a/b4b3dc80406c/captcha.js"></script>
+</head>
+<body>
+    <div id="captcha-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        window.addEventListener("load", function() {
+          const container = document.querySelector("#captcha-container");
+          CaptchaScript.renderCaptcha(container, async (voucher) => {
+              await ChallengeScript.submitCaptcha(voucher);
+              window.location.reload(true);
+          }
+      );
+    });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, you need to verify that you're not a robot by solving a CAPTCHA puzzle.
+         The CAPTCHA puzzle requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>
