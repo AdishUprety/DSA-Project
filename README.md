@@ -22,7 +22,7 @@ Everything sits in `raw/`: the files exactly as they were downloaded or saved, b
 | `raw/wikipedia/`, `raw/wikipedia_2000/`, `raw/wiki_people/` | Wikipedia season pages and manager biographies | [Wikipedia](https://en.wikipedia.org) | Cross-check only; not used in the final analysis |
 | `raw/elofootball/`, `raw/vanours/` | Alternative Elo sources | elofootball.com; van Ours replication data | Explored, not used |
 
-A full file-by-file guide, with naming conventions and column notes, is in [`FILES.md`](FILES.md).
+A full file-by-file guide, with naming conventions and column notes, is in [`FILES.md`](FILES.md). Each subfolder of `raw/` also has its own README explaining how its files are named, and `raw/transfermarkt/README.md` lists all 220 Transfermarkt club IDs.
 
 ## Key definitions
 
